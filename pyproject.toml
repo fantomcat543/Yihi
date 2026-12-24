@@ -1,0 +1,14 @@
+[project]
+name = "exam-answer-key"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = [
+    "flet",
+    "openpyxl",
+]
+
+[tool.flet]
+org = "com.example"
+product = "ExamAnswerKey"
+company = "DataRayane"
+copyright = "Copyright (C) 2026 Ehsan Hayeri"
